@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" width="820" height="240" role="img" aria-labelledby="dwdm-title dwdm-desc">
+  <title id="dwdm-title">PROJ-DWDM-002 Conceptual Analytical Link Block Diagram</title>
+  <desc id="dwdm-desc">Conceptual block diagram of the 32-channel Extended C-Band DWDM link distinguishing analytical derived baseline values from pending OptiSystem 24 simulation outputs.</desc>
+  <rect x="0" y="0" width="820" height="240" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="30" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700">PROJ-DWDM-002 &#8212; 32-Channel Extended C-Band DWDM Link (Conceptual Analytical Baseline)</text>
+  <!-- Block 1: Tx -->
+  <rect x="24" y="56" width="122" height="74" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="85" y="80" fill="#0369a1" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">32&#215; Optical Tx</text>
+  <text x="85" y="98" fill="#334155" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Ext. C-Band</text>
+  <text x="85" y="114" fill="#334155" font-family="Consolas, monospace" font-size="10" text-anchor="middle">0 dBm/ch</text>
+  <!-- Arrow -->
+  <line x1="146" y1="93" x2="176" y2="93" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="176,88 184,93 176,98" fill="#0284c7"/>
+  <!-- Block 2: MUX -->
+  <rect x="184" y="56" width="114" height="74" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="241" y="82" fill="#0369a1" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">DWDM MUX</text>
+  <text x="241" y="100" fill="#334155" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Post-MUX:</text>
+  <text x="241" y="116" fill="#334155" font-family="Consolas, monospace" font-size="10" text-anchor="middle">-2 dBm/ch</text>
+  <!-- Arrow -->
+  <line x1="298" y1="93" x2="328" y2="93" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="328,88 336,93 328,98" fill="#0284c7"/>
+  <!-- Block 3: Multi-Span Loop -->
+  <rect x="336" y="46" width="300" height="94" rx="10" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="486" y="66" fill="#0c4a6e" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">Multi-Span Loop (1&#8211;4 Spans | 60&#8211;240 km*)</text>
+  <rect x="350" y="76" width="124" height="48" rx="6" fill="#ffffff" stroke="#38bdf8" stroke-width="1"/>
+  <text x="412" y="96" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">50 km SMF + DCF*</text>
+  <text x="412" y="113" fill="#475569" font-family="Consolas, monospace" font-size="9.5" text-anchor="middle">Verify DCF locally</text>
+  <line x1="474" y1="100" x2="496" y2="100" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="496,96 502,100 496,104" fill="#0284c7"/>
+  <rect x="502" y="76" width="120" height="48" rx="6" fill="#ffffff" stroke="#38bdf8" stroke-width="1"/>
+  <text x="562" y="96" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">In-Loop EDFA*</text>
+  <text x="562" y="113" fill="#475569" font-family="Consolas, monospace" font-size="9.5" text-anchor="middle">10 / 15 dB options</text>
+  <!-- Arrow -->
+  <line x1="636" y1="93" x2="664" y2="93" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="664,88 672,93 664,98" fill="#0284c7"/>
+  <!-- Block 4: Rx / DEMUX -->
+  <rect x="672" y="56" width="124" height="74" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="734" y="78" fill="#92400e" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">DEMUX + Rx</text>
+  <text x="734" y="96" fill="#92400e" font-family="Consolas, monospace" font-size="9.5" text-anchor="middle">OptiSystem 24</text>
+  <text x="734" y="112" fill="#b45309" font-family="Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle">BER/Q PENDING</text>
+  <!-- Status Strip -->
+  <rect x="24" y="156" width="380" height="52" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="36" y="175" fill="#1e3a8a" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">CLAIM-DWDM-001 [DERIVED ANALYTICAL BASELINE]</text>
+  <text x="36" y="193" fill="#1e40af" font-family="Consolas, monospace" font-size="10">OSNR: 41.43 dB (1 span) | ~35.41 dB (4 spans) &#8212; Script NOT_TESTED</text>
+  <rect x="416" y="156" width="380" height="52" rx="6" fill="#fffbeb" stroke="#fbbf24" stroke-width="1"/>
+  <text x="428" y="175" fill="#92400e" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">CLAIM-DWDM-002 [OPTISYSTEM 24 SIMULATION]</text>
+  <text x="428" y="193" fill="#b45309" font-family="Consolas, monospace" font-size="10">BER / Q-Factor / Eye / OSNR Sweeps &#8212; PENDING (as of 2026-11-24)</text>
+  <!-- Footer -->
+  <text x="410" y="226" fill="#64748b" font-family="Consolas, monospace" font-size="9.2" text-anchor="middle">*EXACT DCF COMPOSITION &amp; EDFA PLACEMENT REQUIRE LOCAL MODEL VERIFICATION &#8212; NOT FOR PUBLICATION</text>
+</svg>

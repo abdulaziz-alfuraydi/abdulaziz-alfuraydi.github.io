@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdulaziz Mohammed Alfuraydi — Electrical Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio for Abdulaziz Mohammed Alfuraydi — Electrical Engineering (Communications & Electronics): 32-Ch DWDM Optical Fiber, 10G FSO, Indoor Li-Fi, Tactical TETRA 450 MHz RF, ESP32 Embedded Systems, and Industrial I&C CO-OP.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="top-nav" aria-label="Primary sections">
+        <a class="brand" href="#top">Abdulaziz Mohammed Alfuraydi</a>
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Credentials &amp; Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div id="top">
+        <span class="hero-kicker">SAUDI NATIONAL &#183; B.SC. ELECTRICAL ENGINEERING &#183; COMMUNICATIONS &amp; ELECTRONICS &#183; EXPECTED JAN 2027</span>
+        <h1>Abdulaziz Mohammed Alfuraydi</h1>
+        <p class="hero-subtitle">
+          Final-year Electrical Engineering student at Majmaah University specializing in
+          <strong>optical communications (32-ch DWDM &amp; 10G FSO), RF propagation (TETRA / 5G), indoor Li-Fi modeling, and ESP32 embedded systems</strong>,
+          complemented by <strong>industrial I&amp;C CO-OP training at SABIC SHARQ</strong>.
+        </p>
+
+        <div class="meta-pills">
+          <span class="pill">Riyadh Region, KSA (Open to All Cities, Shifts &amp; Field)</span>
+          <a class="pill" href="https://github.com/abdulaziz-alfuraydi" rel="noopener noreferrer">github.com/abdulaziz-alfuraydi</a>
+          <a class="pill" href="https://www.linkedin.com/in/abdulaziz-m-alfuraydi" rel="noopener noreferrer">LinkedIn</a>
+          <a class="pill" href="mailto:abdulaziz.alfuraydi1@gmail.com">abdulaziz.alfuraydi1@gmail.com</a>
+        </div>
+
+        <div class="hero-diagram">
+          <img src="assets/hero-comms-optics-embedded.svg" alt="Communications, Optics, and Embedded Systems engineering focus supported by analytical verification and industrial I&C exposure." width="880" height="280">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="projects" aria-labelledby="proj-heading">
+      <div class="section-heading">
+        <h2 id="proj-heading">Selected Engineering Projects</h2>
+        <span class="section-tag">OPTICAL COMMS &#183; RF &#183; EMBEDDED &#183; STANDARDS</span>
+      </div>
+
+      <article class="card">
+        <h3>1. Hybrid Li-Fi / Wi-Fi Secure Communication System (Senior Design Capstone)</h3>
+        <div class="card-meta">
+          <span class="badge badge-info">MATLAB</span>
+          <span class="badge badge-info">Python (NumPy / SciPy)</span>
+          <span class="badge badge-info">ESP32 / FreeRTOS</span>
+          <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/hybrid-lifi-wifi-capstone" rel="noopener noreferrer">GitHub Repo</a></span>
+        </div>
+
+        <p>
+          Two-stream capstone architecture separating indoor optical-channel modeling from embedded firmware development so simulation assumptions stay distinct from hardware testing.
+        </p>
+
+        <div class="diagram-wrap">
+          <img src="assets/lifi-sd1-sd2-boundary.svg" alt="Architecture boundary separating optical-channel simulation in MATLAB and Python from ESP32 embedded firmware." width="820" height="260">
+        </div>
+
+        <div class="grid-2">
+          <div class="sub-panel">
+            <h4>Optical Channel &amp; Receiver Modeling (Simulation)</h4>
+            <ul>
+              <li>Modeled a 3-D Lambertian direct-LOS indoor optical wireless channel in <strong>MATLAB</strong> for a 4-LED room geometry, verifying received optical power distribution across the coverage plane.</li>
+              <li>Benchmarked <strong>OPT101</strong> vs. <strong>Hamamatsu S5971 + OPA380</strong> transimpedance amplifier (TIA) noise and SNR trade-offs across <strong>682 parametric cases</strong> in <strong>Python (NumPy/SciPy)</strong> with automated consistency checks.</li>
+            </ul>
+          </div>
+          <div class="sub-panel">
+            <h4>Embedded Firmware Architecture (ESP32 / ESP-IDF)</h4>
+            <ul>
+              <li>Architected <strong>FreeRTOS C</strong> access-point and terminal firmware featuring dual-UART optical modulation/uplink interfaces and GPIO synchronization control.</li>
+              <li>Implemented <strong>CRC-16</strong> framed backhaul with automatic <strong>Wi-Fi/UDP fallback</strong> to maintain connectivity during optical line-of-sight blockage.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>2. 32-Channel Extended C-Band DWDM Optical Fiber Link (EE 439)</h3>
+        <div class="card-meta">
+          <span class="badge badge-info">OptiSystem 24</span>
+          <span class="badge badge-info">Python</span>
+          <span class="badge badge-info">MATLAB</span>
+          <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/ee439-32ch-dwdm-optical-link" rel="noopener noreferrer">GitHub Repo</a></span>
+          <span class="badge badge-neutral"><a href="https://abdulaziz-alfuraydi.github.io/ee439-32ch-dwdm-optical-link/" rel="noopener noreferrer">Live DWDM Calculator</a></span>
+        </div>
+
+        <p>
+          ITU-T G.694.1 32-channel DWDM optical link (<code>193.1&#8211;196.2 THz</code>, <code>100 GHz</code> spacing; <code>320 Gbps</code> at <code>10G NRZ</code>, scaled to <code>1.28 Tbps</code> at <code>40G NRZ</code>) validated against an independent analytical link budget.
+        </p>
+
+        <div class="diagram-wrap">
+          <img src="assets/dwdm-analytical-concept.svg" alt="Block diagram of the 32-channel Extended C-Band DWDM link combining Python analytical OSNR budgeting with OptiSystem 24 simulation sweeps." width="820" height="240">
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Layer</th>
+                <th>Tools &amp; Scope</th>
+                <th>Key Results</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Analytical Link Budget</strong></td>
+                <td>Python (<code>dwdm_link_budget_calc.py</code>); 32 ch, <code>50 km</code> SMF + <code>10 km</code> slope-matched DCF per span, EDFA (<code>NF = 4.5 dB</code>)</td>
+                <td>1-span theoretical OSNR: <strong><code>41.43 dB</code> CW</strong> / <strong><code>38.21 dB</code> NRZ-adjusted</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Photonic Simulation Sweeps</strong></td>
+                <td><strong>OptiSystem 24</strong> baseline, dispersion compensation, launch-power sweep, and <code>40G NRZ</code> scaling</td>
+                <td><code>50 km</code>: <code>Q = 14.75</code>, <code>OSNR = 38.25 dB</code> (within <code>0.04 dB</code> of theory); <code>100 km</code> failure (<code>Q = 3.25</code>) resolved via DCF + <code>15 dB</code> EDFA through <code>240 km</code> (<code>Q = 29.47</code>); Kerr peak <code>Q = 44.56</code> at <code>+3 dBm/ch</code>; <code>40G</code> (<code>1.28 Tbps</code>) at <code>180 km</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>3. 10 Gbps Free-Space Optics (FSO) Weather-Resilient Link</h3>
+          <div class="card-meta">
+            <span class="badge badge-info">OptiSystem 24</span>
+            <span class="badge badge-info">Python</span>
+            <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/ee439-fso-weather-link-optisystem" rel="noopener noreferrer">GitHub Repo</a></span>
+          </div>
+          <p>
+            Designed and verified a <code>10 Gbps</code>, <code>1550 nm</code>, <code>1 km</code> FSO link across Clear Air (<code>Q = 18.32</code>), Haze/Rain (<code>Q = 8.20</code>), and Fog failure (<code>Q = 2.09</code>, <code>BER = 1.85%</code>) to <strong><code>0.00 dB</code></strong> analytical agreement. Rescued fog performance to <strong><code>Q = 20.08</code></strong> via <code>+10.02 dB</code> engineered margin (<code>14 dBm</code> TX + <code>30 cm</code> receiver aperture).
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>4. Tactical TETRA 450 MHz RF Propagation Analysis</h3>
+          <div class="card-meta">
+            <span class="badge badge-info">CloudRF (ITM)</span>
+            <span class="badge badge-info">Python</span>
+            <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/tetra-450mhz-rf-propagation-fayfa" rel="noopener noreferrer">GitHub Repo</a></span>
+          </div>
+          <p>
+            Modeled a <code>450 MHz</code> UHF tactical TETRA link (<code>25 W</code> TX, <code>6 dBi</code> omni at <code>15 m AGL</code>, <code>1.32 dB</code> LMR-400 loss, <code>-105 dBm</code> RX sensitivity, <code>153.66 dB</code> MAPL) over the Fayfa Mountains using Longley-Rice ITM and ITU-R P.526 diffraction modeling, quantifying why ridge-top repeater placement outperforms raw TX-power scaling.
+          </p>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>5. Harmonics Impact on Induction Motors (EE 288)</h3>
+          <div class="card-meta">
+            <span class="badge badge-info">IEEE Std 519-2022</span>
+            <span class="badge badge-info">IEC 60034-25</span>
+            <span class="badge badge-info">NEMA MG 1</span>
+            <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/ee288-induction-motor-harmonics" rel="noopener noreferrer">GitHub Repo</a></span>
+          </div>
+          <p>
+            Co-authored a standards-based analytical study and Python calculator evaluating induction motor harmonic heating, <code>HVF</code>, torque derating, and PCC compliance limits.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>6. CMOS VLSI Logical Effort &amp; RC Delay Toolkit</h3>
+          <div class="card-meta">
+            <span class="badge badge-info">Python</span>
+            <span class="badge badge-info">CMOS VLSI</span>
+            <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/cmos-vlsi-logical-effort-toolkit" rel="noopener noreferrer">GitHub Repo</a></span>
+          </div>
+          <p>
+            Zero-dependency Python toolkit with automated unit tests computing optimal Logical Effort path delay (<code>D = N&#183;f* + P</code>), backward-pass gate sizing, and Elmore RC delay for static CMOS chains.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-heading">
+      <div class="section-heading">
+        <h2 id="exp-heading">Industrial Experience</h2>
+        <span class="section-tag">JUN 2026 &#8211; AUG 2026 &#183; JUBAIL, KSA</span>
+      </div>
+
+      <article class="card">
+        <h3>Instrumentation &amp; Control (I&amp;C) CO-OP Trainee &#8212; SABIC SHARQ</h3>
+        <div class="card-meta">
+          <span class="badge badge-info">Eastern Petrochemical Company</span>
+          <span class="badge badge-neutral">On-Site &#183; Cooperative Training</span>
+        </div>
+
+        <ul>
+          <li>Assisted under supervision with <strong>HART/FSK</strong> field loop troubleshooting, <strong>Siemens S7 PLC CPU</strong> replacement under <strong>Lockout/Tagout (LOTO)</strong> procedures, and differential-pressure transmitter calibration using <strong>Emerson AMS TREX</strong>.</li>
+          <li>Observed supervised <strong>Safety Instrumented System (SIS)</strong> signal testing and machinery proximity-probe adjustment in a continuous petrochemical facility, following industrial HSE and confidentiality standards.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="education" aria-labelledby="edu-heading">
+      <div class="section-heading">
+        <h2 id="edu-heading">Education, Certifications, Leadership &amp; Skills</h2>
+        <span class="section-tag">VERIFIED CREDENTIALS</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Education &amp; Certifications</h3>
+          <p><strong>B.Sc. in Electrical Engineering</strong><br>Communications &amp; Electronics Track<br>Majmaah University</p>
+          <p><span class="badge badge-info">Expected Jan 2027</span></p>
+          <ul>
+            <li><a href="https://coursera.org/verify/FCVK9DYGS4MR" rel="noopener noreferrer"><strong>LEDs &amp; Semiconductor Lasers</strong></a> &#8212; CU Boulder (Coursera, Nov 2026)</li>
+            <li><a href="https://coursera.org/verify/8UL0PAR7FYB7" rel="noopener noreferrer"><strong>Digital Design for VLSI Chip Design</strong></a> &#8212; L&amp;T EduTech (Coursera, Nov 2026)</li>
+            <li><strong>PLC Ladder Logic: 1 The Basics</strong> &#8212; LinkedIn Learning (Jul 2026)</li>
+            <li><strong>Standard PCB Design Flow &amp; Advanced Simulation</strong> &#8212; Siemens / CDT (Sep 2026)</li>
+            <li><a href="https://coursera.org/verify/QHJKGS4ENB6V" rel="noopener noreferrer"><strong>Introduction to Programming with MATLAB</strong></a> &#8212; Vanderbilt (Coursera, May 2025)</li>
+            <li><a href="https://coursera.org/verify/CGQP8OTTXSJ7" rel="noopener noreferrer"><strong>Wireless Communications for Everybody</strong></a> &#8212; Yonsei Univ. (Coursera, Mar 2025)</li>
+            <li><a href="https://coursera.org/verify/8AEMWRFMF6RO" rel="noopener noreferrer"><strong>Electrical Power Distribution</strong></a> &#8212; L&amp;T EduTech (Coursera, Dec 2024)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Leadership &amp; Languages</h3>
+          <ul>
+            <li><strong>Treasurer / Finance Officer</strong> &#8212; EE College Innovation Club, Majmaah University (<code>2023&#8211;2025</code>)</li>
+            <li><strong>University Chess Team</strong> &#8212; Majmaah University (<code>2024&#8211;Present</code>): 2 national inter-university championships (14th place 4v4 team + 2025 KFUPM)</li>
+            <li><strong>Languages:</strong> Arabic (Native); English (Professional Working Proficiency)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Technical Toolkit</h3>
+          <ul>
+            <li><strong>Comms, Optics &amp; RF:</strong> MATLAB, Python (NumPy, SciPy, Matplotlib, OptiCommPy, scikit-rf), OptiSystem 24, CloudRF (ITM)</li>
+            <li><strong>Embedded &amp; Circuits:</strong> ESP32 / C (FreeRTOS), Arduino IDE, NI Multisim, Git / GitHub</li>
+            <li><strong>Coursework Breadth:</strong> <a href="docs/EE435_Metamaterial_Antennas_5G_Abdulaziz.pdf">5G Metamaterial Antennas (EE 435, PDF)</a>, CMOS VLSI (EE 415), Networks (EE 428)</li>
+            <li><strong>Industrial I&amp;C Exposure:</strong> HART/FSK, Siemens S7 PLC (LOTO), Emerson AMS TREX, SIS, pymodbus</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-heading">
+        <h2 id="contact-heading">Contact &amp; Profiles</h2>
+        <span class="section-tag">OPEN TO KSA &amp; GCC OPPORTUNITIES</span>
+      </div>
+
+      <div class="card">
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:abdulaziz.alfuraydi1@gmail.com">abdulaziz.alfuraydi1@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/abdulaziz-alfuraydi" rel="noopener noreferrer">https://github.com/abdulaziz-alfuraydi</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/abdulaziz-m-alfuraydi" rel="noopener noreferrer">https://www.linkedin.com/in/abdulaziz-m-alfuraydi</a></li>
+          <li><strong>Phone (KSA):</strong> Available on direct CV / upon recruiter request</li>
+          <li><strong>Availability:</strong> Riyadh Region, Saudi Arabia &#8212; open to all KSA &amp; GCC cities, shift work, and field engineering roles.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Abdulaziz Mohammed Alfuraydi (&#1593;&#1576;&#1583;&#1575;&#1604;&#1593;&#1586;&#1610;&#1586; &#1605;&#1581;&#1605;&#1583; &#1575;&#1604;&#1601;&#1585;&#1610;&#1583;&#1610;)</strong> &#8212; Electrical Engineering Portfolio
+      </div>
+      <div>
+        Static HTML5 &#183; CSS3 &#183; SVG | Zero JavaScript &#183; Zero External Dependencies
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

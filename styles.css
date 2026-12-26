@@ -1,0 +1,450 @@
+/* Pure CSS3 Static Engineering Portfolio Stylesheet — INTERNAL DRAFT (NOT FOR PUBLICATION)
+ * Zero external fonts, zero external assets, zero JavaScript required.
+ * Target: HP EliteBook 840 G4 local preview & future approved GitHub Pages deployment.
+ */
+
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --border: #dbe3ee;
+  --navy: #0b1324;
+  --navy-mid: #162540;
+  --cyan: #0284c7;
+  --cyan-soft: #e0f2fe;
+  --amber: #b45309;
+  --amber-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --ok: #166534;
+  --ok-soft: #dcfce7;
+  --radius: 12px;
+  --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  --font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 16px;
+  max-width: 100%;
+  overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+/* Mandatory Fail-Closed Draft Banner */
+.draft-banner {
+  background: #7f1d1d;
+  color: #ffffff;
+  text-align: center;
+  padding: 0.65rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border-bottom: 3px solid #f59e0b;
+}
+
+.draft-banner span {
+  font-family: var(--font-mono);
+  background: rgba(255, 255, 255, 0.16);
+  padding: 0.12rem 0.45rem;
+  border-radius: 4px;
+  margin: 0 0.25rem;
+}
+
+/* Header & Navigation */
+.site-header {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  color: #f8fafc;
+  padding: 2.25rem 1.25rem 2.75rem;
+  border-bottom: 4px solid var(--cyan);
+}
+
+.container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #f8fafc;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.25rem 0.4rem;
+  border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.18);
+  outline: none;
+}
+
+.hero-kicker {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #7dd3fc;
+  background: rgba(2, 132, 199, 0.22);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 3.8vw, 2.55rem);
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  margin: 0 0 1.25rem;
+  max-width: 780px;
+  color: #cbd5e1;
+  font-size: 1.04rem;
+}
+
+.meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.pill {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  color: #e2e8f0;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+}
+
+.hero-diagram {
+  margin-top: 1.25rem;
+  background: #0b1324;
+  border-radius: var(--radius);
+  padding: 0.5rem;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.hero-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Main Content */
+main {
+  padding: 2rem 1.25rem 3.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0 0 1.15rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--navy);
+}
+
+.section-tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.25rem;
+}
+
+.card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+}
+
+.badge-info {
+  background: var(--cyan-soft);
+  color: #0369a1;
+}
+
+.badge-warn {
+  background: var(--amber-soft);
+  color: #92400e;
+}
+
+.badge-blocked {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.badge-neutral {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+/* Grid Helpers */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.sub-panel {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+}
+
+.sub-panel h4 {
+  margin: 0 0 0.45rem;
+  font-size: 0.96rem;
+  color: var(--navy);
+}
+
+.sub-panel ul,
+.card ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.card li,
+.sub-panel li {
+  margin-bottom: 0.4rem;
+}
+
+.callout {
+  border-left: 4px solid var(--amber);
+  background: #fffbeb;
+  padding: 0.85rem 1rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.92rem;
+  color: #78350f;
+  margin-top: 0.85rem;
+}
+
+.callout-danger {
+  border-left-color: var(--danger);
+  background: #fef2f2;
+  color: #7f1d1d;
+}
+
+.diagram-wrap {
+  margin: 1rem 0;
+  padding: 0.5rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.diagram-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Tables */
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+th {
+  background: var(--surface-alt);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: #eef2f7;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  color: #0f172a;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 1.85rem 1.25rem;
+  font-size: 0.88rem;
+  border-top: 3px solid var(--amber);
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 820px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .draft-banner {
+    font-size: 0.76rem;
+    padding: 0.55rem 0.75rem;
+  }
+  .site-header {
+    padding: 1.4rem 0.9rem 1.85rem;
+  }
+  .hero-kicker {
+    font-size: 0.68rem;
+    border-radius: 8px;
+  }
+  .pill {
+    font-size: 0.74rem;
+  }
+  main {
+    padding: 1.25rem 0.9rem 2.25rem;
+  }
+  .card {
+    padding: 1rem 0.95rem;
+    min-width: 0;
+  }
+  .nav-links {
+    gap: 0.5rem;
+  }
+  table {
+    font-size: 0.8rem;
+  }
+}
+
+/* Print / PDF Rules */
+@media print {
+  body {
+    background: #ffffff;
+    font-size: 11pt;
+  }
+  .top-nav {
+    display: none;
+  }
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
