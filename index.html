@@ -72,13 +72,13 @@
             <h4>Optical Channel &amp; Receiver Modeling (Simulation)</h4>
             <ul>
               <li>Modeled a 3-D Lambertian direct-LOS indoor optical wireless channel in <strong>MATLAB</strong> for a 4-LED room geometry, verifying received optical power distribution across the coverage plane.</li>
-              <li>Benchmarked <strong>OPT101</strong> vs. <strong>Hamamatsu S5971 + OPA380</strong> transimpedance amplifier (TIA) noise and SNR trade-offs across <strong>682 parametric cases</strong> in <strong>Python (NumPy/SciPy)</strong> with automated consistency checks.</li>
+              <li>Screened <strong>OPT101</strong> vs. <strong>Hamamatsu S5971 + OPA380</strong> transimpedance amplifier (TIA) noise and SNR trade-offs from datasheets across <strong>682 parametric cases</strong> in <strong>Python (NumPy/SciPy)</strong> with automated consistency checks.</li>
             </ul>
           </div>
           <div class="sub-panel">
             <h4>Embedded Firmware Architecture (ESP32 / ESP-IDF)</h4>
             <ul>
-              <li>Architected <strong>FreeRTOS C</strong> access-point and terminal firmware featuring dual-UART optical modulation/uplink interfaces and GPIO synchronization control.</li>
+              <li>Co-developed <strong>FreeRTOS C</strong> access-point and terminal firmware featuring dual-UART optical modulation/uplink interfaces and GPIO synchronization control (software-tested; bench testing pending).</li>
               <li>Implemented <strong>CRC-16</strong> framed backhaul with automatic <strong>Wi-Fi/UDP fallback</strong> to maintain connectivity during optical line-of-sight blockage.</li>
             </ul>
           </div>
@@ -116,12 +116,12 @@
               <tr>
                 <td><strong>Analytical Link Budget</strong></td>
                 <td>Python (<code>dwdm_link_budget_calc.py</code>); 32 ch, <code>50 km</code> SMF + <code>10 km</code> slope-matched DCF per span, EDFA (<code>NF = 4.5 dB</code>)</td>
-                <td>1-span theoretical OSNR: <strong><code>41.43 dB</code> CW</strong> / <strong><code>38.21 dB</code> NRZ-adjusted</strong></td>
+                <td>1-span theoretical OSNR: <strong><code>41.43 dB</code> CW</strong> / <strong><code>~38.14 dB</code> NRZ effective estimate</strong></td>
               </tr>
               <tr>
                 <td><strong>Photonic Simulation Sweeps</strong></td>
                 <td><strong>OptiSystem 24</strong> baseline, dispersion compensation, launch-power sweep, and <code>40G NRZ</code> scaling</td>
-                <td><code>50 km</code>: <code>Q = 14.75</code>, <code>OSNR = 38.25 dB</code> (within <code>0.04 dB</code> of theory); <code>100 km</code> failure (<code>Q = 3.25</code>) resolved via DCF + <code>15 dB</code> EDFA through <code>240 km</code> (<code>Q = 29.47</code>); Kerr peak <code>Q = 44.56</code> at <code>+3 dBm/ch</code>; <code>40G</code> (<code>1.28 Tbps</code>) at <code>180 km</code></td>
+                <td><code>50 km</code>: <code>Q = 14.75</code>, <code>OSNR = 38.25 dB</code> (cross-checked in Python); <code>100 km</code> failure (<code>Q = 3.25</code>) resolved via <code>4 &#215; (50 km SMF + 10 km DCF + 15 dB EDFA) = 240 km</code> total fiber (<code>Q = 29.47</code>); Kerr peak <code>Q = 44.56</code> at <code>+3 dBm/ch</code> (<code>120 km</code>); <code>40G</code> (<code>1.28 Tbps</code>) at <code>180 km</code></td>
               </tr>
             </tbody>
           </table>
@@ -159,12 +159,12 @@
           <h3>5. Harmonics Impact on Induction Motors (EE 288)</h3>
           <div class="card-meta">
             <span class="badge badge-info">IEEE Std 519-2022</span>
-            <span class="badge badge-info">IEC 60034-25</span>
-            <span class="badge badge-info">NEMA MG 1</span>
+            <span class="badge badge-info">NEMA MG 1 Part 30</span>
             <span class="badge badge-neutral"><a href="https://github.com/abdulaziz-alfuraydi/ee288-induction-motor-harmonics" rel="noopener noreferrer">GitHub Repo</a></span>
+            <span class="badge badge-neutral"><a href="https://abdulaziz-alfuraydi.github.io/ee288-induction-motor-harmonics/" rel="noopener noreferrer">Live Harmonics Calculator</a></span>
           </div>
           <p>
-            Co-authored a standards-based analytical study and Python calculator evaluating induction motor harmonic heating, <code>HVF</code>, torque derating, and PCC compliance limits.
+            Co-authored a standards-based analytical study, interactive web calculator, and tested Python tool evaluating 5th&#8211;19th voltage harmonics, <code>HVF</code> thermal derating, and IEEE 519 PCC limits.
           </p>
         </article>
 
@@ -236,10 +236,10 @@
         <div class="card">
           <h3>Technical Toolkit</h3>
           <ul>
-            <li><strong>Comms, Optics &amp; RF:</strong> MATLAB, Python (NumPy, SciPy, Matplotlib, OptiCommPy, scikit-rf), OptiSystem 24, CloudRF (ITM)</li>
-            <li><strong>Embedded &amp; Circuits:</strong> ESP32 / C (FreeRTOS), Arduino IDE, NI Multisim, Git / GitHub</li>
+            <li><strong>Comms, Optics &amp; RF:</strong> MATLAB, Python (NumPy, SciPy, Matplotlib), OptiSystem 24, CloudRF (ITM)</li>
+            <li><strong>Embedded &amp; Circuits:</strong> ESP32 / C (FreeRTOS), NI Multisim, Git / GitHub</li>
             <li><strong>Coursework Breadth:</strong> <a href="docs/EE435_Metamaterial_Antennas_5G_Abdulaziz.pdf">5G Metamaterial Antennas (EE 435, PDF)</a>, CMOS VLSI (EE 415), Networks (EE 428)</li>
-            <li><strong>Industrial I&amp;C Exposure:</strong> HART/FSK, Siemens S7 PLC (LOTO), Emerson AMS TREX, SIS, pymodbus</li>
+            <li><strong>Industrial I&amp;C Exposure:</strong> HART/FSK (4&#8211;20 mA), Siemens S7 PLC (PTW/LOTO), Emerson AMS Trex, Fluke 789, observed Triconex SIS (NAMUR NE 43) &amp; Bently Nevada</li>
           </ul>
         </div>
       </div>

@@ -1,6 +1,5 @@
-/* Pure CSS3 Static Engineering Portfolio Stylesheet — INTERNAL DRAFT (NOT FOR PUBLICATION)
+/* Pure CSS3 Static Engineering Portfolio Stylesheet
  * Zero external fonts, zero external assets, zero JavaScript required.
- * Target: HP EliteBook 840 G4 local preview & future approved GitHub Pages deployment.
  */
 
 :root {
@@ -46,26 +45,6 @@ body {
   max-width: 100%;
   overflow-x: clip;
   overflow-wrap: break-word;
-}
-
-/* Mandatory Fail-Closed Draft Banner */
-.draft-banner {
-  background: #7f1d1d;
-  color: #ffffff;
-  text-align: center;
-  padding: 0.65rem 1rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  border-bottom: 3px solid #f59e0b;
-}
-
-.draft-banner span {
-  font-family: var(--font-mono);
-  background: rgba(255, 255, 255, 0.16);
-  padding: 0.12rem 0.45rem;
-  border-radius: 4px;
-  margin: 0 0.25rem;
 }
 
 /* Header & Navigation */
